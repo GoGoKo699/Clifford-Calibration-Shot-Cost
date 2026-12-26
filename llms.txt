@@ -1,0 +1,20 @@
+# The shot cost of Clifford calibration
+
+Start with README.md for the question, main result and examples. The learner predicts a noisy Pauli mean from fresh matched circuit runs with independently chosen Clifford angles. The number M counts all specified binary Pauli fault locations, including known ones. The learner cannot directly execute the target.
+
+## Proof route
+- science/README.md maps the argument.
+- science/model.md defines the minimax cost, access, error and asymptotic order.
+- science/estimator.md explains grid witnesses, Walsh sampling and the separate correlated-law, sign-only example.
+- science/coding.md constructs near-uniform messages, the code and log-depth classical decoder.
+- science/record.md proves the simultaneous bound for the noisy data plus one linear bit.
+- science/decoder.md compiles the target and proves the adaptive whole-output lower bound.
+- science/boundary.md covers the lower-noise estimator and two repetition triples.
+
+## Reader route
+- learning/README.md translates the conventions of O’Donnell's textbook.
+- learning/milestones.md gives thirty connected questions.
+- references/README.md distinguishes exact transfer, gate learning and mitigation. references/sources.bib supplies bibliographic records.
+- verification/README.md describes the six finite checks. From the repository root run python3 -B -m unittest discover -s verification -v.
+
+Do not infer classical efficiency from shot cost, a sharp exponent from exponential order, or a universal threshold from two fixed design points. The limit for independent flips allows full output access. The sharper correlated example only returns one Pauli sign.
