@@ -44,7 +44,7 @@ Translation by the codeword and multiplication by its parity preserve the absolu
              = (1-2\min(p,q))^{|r|}.
 ```
 
-Thus masks of weight at least $`\alpha n`$ for any fixed positive $`\alpha`$ are harmless. Conditioning on the final record has been included in this calculation.
+Thus masks of weight at least $`\alpha n`$ for any fixed positive $`\alpha`$ give exponentially small signed mass. Conditioning on the final record has been included in this calculation.
 
 ## Short parities share one hidden bit
 
